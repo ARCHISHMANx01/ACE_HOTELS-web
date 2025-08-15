@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <title>ACE HOTELS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css" integrity="sha512-UTNP5BXLIptsaj5WdKFrkFov94lDx+eBvbKyoe1YAfjeRPC+gT5kyZ10kOHCfNZqEui1sxmqvodNUx3KbuYI/A==" crossorigin="anonymous"
+    referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header class="header" id="navigation-menu">
+    <div class="container">
+      <nav>
+        <a href="#" class="logo"> <img src="image/logo1.jpeg" alt=""> </a>
+
+        <ul class="nav-menu">
+          <li> <a href="#home" class="nav-link">Home</a> </li>
+          <li> <a href="#about" class="nav-link">About</a> </li>
+          <li> <a href="#rooms" class="nav-link">Rooms</a> </li>
+          <li> <a href="#restaurant" class="nav-link">Restaurant</a> </li>
+          <li> <a href="#gallery" class="nav-link">Gallery</a> </li>
+          <li> <a href="#contact" class="nav-link">Contact</a> </li>
+        </ul>
+
+        <div class="hambuger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="home" id="home">
+    <div class="head_container">
+      <div class="box">
+        <div class="text">
+          <h1>ACE HOTELS</h1>
+          <p>Serving you the Best Quality , is our Top-Most Priority. </p>
+          <button>MORE INFO</button>
+        </div>
+      </div>
+      <div class="image">
+        <img src="image/uhome4.jpg" class="slide">
+      </div>
+      <div class="image_item">
+        <img src="image/uhome4.jpg" alt="" class="slide active" onclick="img('image/uhome4.jpg')">
+        <img src="image/uhome1.jpg" alt="" class="slide" onclick="img('image/uhome1.jpg')">
+        <img src="image/uhome3.jpg" alt="" class="slide" onclick="img('image/uhome3.jpg')">
+        <img src="image/uhome2.jpg" alt="" class="slide" onclick="img('image/uhome2.jpg')">
+      </div>
+    </div>
+  </section>
+ 
+
+  <section class="book">
+    <div class="container flex">
+      <div class="input grid">
+        <div class="box">
+          <label>Check-in:</label>
+          <input type="date" placeholder="Check-in-Date">
+        </div>
+        <div class="box">
+          <label>Check-out:</label>
+          <input type="date" placeholder="Check-out-Date">
+        </div>
+        <div class="box">
+          <label>Adults:</label> <br>
+          <input type="number" placeholder="0">
+        </div>
+        <div class="box">
+          <label>Children:</label> <br>
+          <input type="number" placeholder="0">
+        </div>
+      </div>
+      <div class="search">
+        <input type="submit" value="SEARCH">
+      </div>
+    </div>
+  </section>
+  <section class="about top" id="about">
+    <div class="container flex">
+      <div class="left">
+        <div class="img">
+          <img src="image/ua1.jpg" alt="" class="image1">
+          <img src="image/ua2.jpg" alt="" class="image2">
+        </div>
+      </div>
+      <div class="right">
+        <div class="heading">
+          <h5>HERE COMFORT MEETS EXCELLENCE.</h5>
+          <h2>Welcome to Ace Hotels</h2>
+            <p>At Ace Hotels, we pride ourselves on offering a seamless blend of modern luxury, warm hospitality, and unmatched comfort. Whether you're traveling for business or leisure, our hotel is designed to provide a relaxing retreat with top-tier amenities, stylish accommodations, and personalized service.
+Located in the heart of Goa, Ace Hotels is the perfect choice for discerning travelers seeking a memorable stay. Our thoughtfully designed rooms and suites feature contemporary decor, plush bedding, and state-of-the-art facilities to ensure your utmost comfort.
+Indulge in exquisite dining at our on-site restaurant, unwind with a refreshing drink at the bar, or take a dip in our sparkling swimming pool. For business travelers, our well-equipped conference rooms and high-speed connectivity make us an ideal destination for meetings and corporate events.
+At Ace Hotels, every guest is special. Our dedicated team is committed to making your stay exceptional, with attention to detail and a passion for hospitality.</p>
+            <h5>Experience the Ace difference - Book your stay with us today!</h5> 
+         <button class="btn1">READ MORE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrapper top">
+    <div class="container">
+      <div class="text">
+        <h1> Our Premium Amenities </h1>
+        <p> From beachside cocktails to rejuvenating spa treatments. </p><p>Relax , explore , or work - your perfect stay awaits.</p>
+        
+
+        <div class="content">
+          <div class="box flex">
+            <i class="fas fa-swimming-pool"></i>
+            <span>Swimming pool</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-dumbbell"></i>
+            <span>Gym & yoga</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-spa"></i>
+            <span>Spa & massage</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-ship"></i>
+            <span>Boat Tours</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-wine-glass"></i>
+            <span>Bars</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-microphone"></i>
+            <span>Conference room</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-car"></i>
+            <span>Parking</span>
+          </div>
+          <div class="box flex">
+            <i class="fas fa-umbrella-beach"></i>
+            <span>Private Beach</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="room top" id="rooms">
+    <div class="container">
+      <div class="heading_top flex1">
+        <div class="heading">
+          <h5>RAISING COMFORT TO THE HIGHEST LEVEL</h5>
+          <h2>Rooms & Suites</h2>
+        </div>
+        <div class="button">
+          <button class="btn1">VIEW ALL</button>
+        </div>
+      </div>
+
+      <div class="content grid">
+        <div class="box">
+          <div class="img">
+            <img src="image/ur1.jpg" alt="">
+          </div>
+          <div class="text">
+            <h3>Deluxe double-bed Rooms</h3>
+            <p> <span>Rs</span> 8000 <span>/per night</span> </p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="img">
+            <img src="image/ur2.jpg" alt="">
+          </div>
+          <div class="text">
+            <h3>Super Deluxe Luxury Rooms</h3>
+            <p> <span>Rs</span> 11000 <span>/per night</span> </p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="img">
+            <img src="image/ur3.jpg" alt="">
+          </div>
+          <div class="text">
+            <h3>Executive Suites</h3>
+            <p> <span>Rs</span> 25000 <span>/per night</span> </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrapper wrapper2 top">
+    <div class="container">
+      <div class="text">
+        <div class="heading">
+          <h5>AT THE HEART OF COMMUNICATION</h5>
+          <h2>People Say</h2>
+        </div>
+
+        <div class="para">
+          <p> "The executive suite was worth every penny — spacious, modern, and the balcony sunrise views were incredible!! , this hotel nails luxury with a personal touch."</p>
+
+          <div class="box flex">
+            <div class="img">
+              <img src="image/peoplesay1.jpg" alt="">
+            </div>
+            <div class="name">
+              <h5>Bill Gates</h5>
+              <h5>2 Months Ago</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="restaurant top" id="restaurant">
+    <div class="container flex">
+      <div class="left">
+        <img src="image/restaurant.jpg" alt="">
+      </div>
+      <div class="right">
+        <div class="text">
+          <h2>Our Restaurant</h2>
+          <p>"From spicy Indian curries to handmade Italian pasta, savor a world of flavors at Ace Hotels' gourmet restaurants. Indulge in fiery Mexican tacos, aromatic Chinese stir-fries, and more—every bite is a global culinary journey."</p>
+        </div>
+        <div class="accordionWrapper">
+          <div class="accordionItem open">
+            <h2 class="accordionIHeading">Indian Kitchen</h2>
+            <div class="accordionItemContent">
+              <p>"Fragrant biryanis, buttery naans, and creamy curries—spiced to perfection in every bite."
+"From tandoori flames to sweet gulab jamun, experience India's royal and rustic tastes."
+              </p>
+            </div>
+          </div>
+          <div class="accordionItem close">
+            <h2 class="accordionIHeading">Mexican Kitchen</h2>
+            <div class="accordionItemContent">
+              <p>"Fresh guacamole, smoky chipotle tacos, and margaritas that pack a punch—fiery flavors under one roof."
+"Dive into vibrant street-food vibes with our sizzling fajitas and churros dipped in chocolate."
+              </p>
+            </div>
+          </div>
+          <div class="accordionItem close">
+            <h2 class="accordionIHeading">Italian Kitchen</h2>
+            <div class="accordionItemContent">
+              <p>"Handcrafted pastas, wood-fired pizzas, and rich risottos—authentic Italian flavors that transport you to Rome."
+"Sip on fine wines and finish with tiramisu, because la dolce vita begins here at Ace Hotels."
+              </p>
+            </div>
+          </div>
+          <div class="accordionItem close">
+            <h2 class="accordionIHeading">Chinese Kitchen</h2>
+            <div class="accordionItemContent">
+              <p>"Savor the wok's magic with bold Sichuan spices, crispy Peking duck, and steaming dim sum delights."
+"Every dish tells a story of tradition—from Cantonese classics to fiery Hunan specialties."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+
+
+
+  <section class="gallary mtop " id="gallery">
+    <div class="container">
+      <div class="heading_top flex1">
+        <div class="heading">
+          <h5>WELCOME TO OUR PHOTO GALLERY</h5>
+          <h3>"Let our visuals sweep you away into a dreamscape of elegance, passion, and unforgettable escapes."</h3>
+        </div>
+        <div class="button">
+          <button class="btn1">VIEW GALLERY</button>
+        </div>
+      </div>
+
+      <div class="owl-carousel owl-theme">
+        <div class="item">
+          <img src="image/ug1.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug2.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug3.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug4.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug5.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug6.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug7.jpg" alt="">
+        </div>
+        <div class="item">
+          <img src="image/ug8.jpg" alt="">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js" integrity="sha512-gY25nC63ddE0LcLPhxUJGFxa2GoIyA5FLym4UJqHDEMHjp8RET6Zn/SHo1sltt3WuVtqfyxECP38/daUc/WVEA==" crossorigin="anonymous"
+    referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous"
+    referrerpolicy="no-referrer"></script>
+  
+
+
+  <section class="map top">
+    <iframe src= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15380.510443493775!2d73.80147331197627!3d15.477566591530588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfc0db2f977b03%3A0xd609133f181e989d!2sMiramar%2C%20Panaji%2C%20Goa!5e0!3m2!1sen!2sin!4v1749825391917!5m2!1sen!2sin"width="600" height="450" style="border:0;"
+      allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+
+  <footer>
+    <div class="container grid top">
+      <div class="box">
+        <img src="https://img.icons8.com/external-flatart-icons-flat-flatarticons/48/000000/external-hotel-hotel-services-and-city-elements-flatart-icons-flat-flatarticons-1.png" />
+        <p>"Seamless stays, effortless payments ,pay your way—credit, debit, digital, or cash, we make checkout as smooth as your stay."</p>
+
+        <p> We accept all major cards, digital wallets, and currencies.</p>
+        <div class="payment grid">
+          <img src="https://img.icons8.com/color/48/000000/visa.png" />
+          <img src="https://img.icons8.com/color/48/000000/mastercard.png" />
+          <img src="https://img.icons8.com/color-glass/48/000000/paypal.png" />
+          <img src="https://img.icons8.com/fluency/48/000000/amex.png" />
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Recent News</h3>
+
+        <ul>
+          <li>Our Secret Island Boat Tour Is Just for You,</li>
+          <li>Chill and Escape in Our Natural Shelters.</li>
+          <li></li>
+          <li>Live Music Concerts tickets also available.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>For Customers</h3>
+        <ul>
+          <li>About Ace Hotels</li>
+          <li>Customer Care/Help</li>
+          <li>Corporate Accounts</li>
+          <li>Financial Information</li>
+          <li>Terms & Conditions</li>
+        </ul>
+      </div>
+
+      <div class="box" id ="contact">
+        <h3>Contact Us</h3>
+
+        <ul>
+          <li>104 Miramar Beach, Panaji, Goa, 403001</li>
+          <li><i class="far fa-envelope"></i>acehotels@gmail.com </li>
+          <li><i class="far fa-phone-alt"></i>+91 9765434511</li>
+          <li><i class="far fa-phone-alt"></i>+91 9765434522</li>
+          <li><i class="far fa-comments"></i>24/7 Customer Services </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+
+</html>
